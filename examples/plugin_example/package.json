@@ -1,0 +1,13 @@
+{
+  "name": "@example/openclaw-greeting",
+  "version": "1.0.0",
+  "description": "A minimal example OpenClaw plugin",
+  "main": "index.ts",
+  "openclaw": {
+    "extensions": ["index.ts"]
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "openclaw": "*"
+  }
+}

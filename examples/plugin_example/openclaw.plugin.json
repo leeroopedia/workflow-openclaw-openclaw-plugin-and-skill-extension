@@ -1,0 +1,22 @@
+{
+  "id": "example-greeting",
+  "name": "Example Greeting Plugin",
+  "description": "A minimal example plugin that registers a greeting tool.",
+  "version": "1.0.0",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "defaultName": {
+        "type": "string",
+        "description": "Default name to greet"
+      }
+    }
+  },
+  "uiHints": {
+    "defaultName": {
+      "label": "Default Name",
+      "help": "The name used when no name is provided",
+      "placeholder": "World"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+# Default configuration for the OpenClaw Plugin and Skill Extension workflow.
+#
+# These values mirror OpenClaw's built-in defaults and are used as fallbacks
+# when the user's openclaw.json does not specify a value.
+
+openclaw_config_dir: "~/.openclaw"
+openclaw_extensions_dir: "~/.openclaw/extensions"
+openclaw_skills_dir: "~/.openclaw/skills"
+openclaw_workspace_dir: "~/.openclaw/workspace"
+
+plugins:
+  enabled: true
+  allow: []
+  deny: []
+  slots:
+    memory: null
+
+skills:
+  allow_bundled:
+    - "*"
+  load:
+    extra_dirs: []
+    watch: false
+  install:
+    prefer_brew: false
+    node_manager: "npm"
+
+# Plugin manifest required fields
+plugin_manifest_filename: "openclaw.plugin.json"
+plugin_manifest_required_fields:
+  - "id"
+  - "configSchema"
+
+# Skill frontmatter recognized fields
+skill_frontmatter_fields:
+  - "name"
+  - "description"
+  - "os"
+  - "requires"
+  - "always"
+  - "install"
+  - "emoji"
+  - "homepage"
+  - "command-name"
+  - "user-invocable"
+  - "disable-model-invocation"
+  - "command-dispatch"
+  - "command-tool"
+  - "command-arg-mode"
